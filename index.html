@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ореховый рай</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #8B5A2B; /* Древесно-коричневый */
+            --secondary-color: #D2B48C; /* Песочный */
+            --accent-color: #556B2F; /* Оливковый */
+            --text-color: #333;
+            --bg-color: #fcf9f2;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(139, 90, 43, 0.8), rgba(85, 107, 47, 0.8)), url('https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: var(--accent-color);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 25px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #435525;
+            transform: translateY(-2px);
+        }
+
+        /* Products Section */
+        .products {
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 25%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 2rem 5%;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none; /* Простая мобильная версия скрывает меню */
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Ореховый рай</a>
+        <nav>
+            <!-- <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#products">Каталог</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul> -->
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Энергия природы в каждом орешке</h1>
+        <p>Премиальные подарочные наборы из отборных орехов и сухофруктов. Идеальный подарок для себя и близких.</p>
+        <a href="#products" class="btn">Выбрать набор</a>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Популярные наборы</h2>
+        <div class="grid">
+            <!-- Товар 1 -->
+            <div class="card">
+                <img src="./орешки-1.jpg" alt="Набор Энергия">
+                <div class="card-content">
+                    <h3>Набор "Энергия дня"</h3>
+                    <p>Миндаль, кешью, грецкий орех и клюква. Отличный перекус для продуктивного дня. Диаметр коробки: 18см</p>
+                    <span class="price">1 500 ₽</span>
+                    <a href="#" class="btn">В корзину</a>
+                </div>
+            </div>
+
+            <!-- Товар 2 -->
+            <div class="card">
+                <img src="./орешки-2.jpg" alt="Набор Экзотика">
+                <div class="card-content">
+                    <h3>Набор "Экзотика"</h3>
+                    <p>Макадамия, пекан, бразильский орех и сушеное манго. Погружение в тропики. Размер коробки: 14см*14см</p>
+                    <span class="price">500 ₽</span>
+                    <a href="#" class="btn">В корзину</a>
+                </div>
+            </div>
+
+            <!-- Товар 3 -->
+            <!-- <div class="card">
+                <img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Набор Премиум">
+                <div class="card-content">
+                    <h3>Подарочный бокс "Премиум"</h3>
+                    <p>Все виды благородных орехов в элегантной деревянной шкатулке.</p>
+                    <span class="price">4 500 ₽</span>
+                    <a href="#" class="btn">В корзину</a>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <h3>Ореховый рай</h3>
+        <p>Телефон: +7 (921) 926 88 65 | Email: ek.angelcake@yandex.ru</p>
+    </footer>
+
+</body>
+</html>
